@@ -63,7 +63,6 @@ class Gameboard {
 class Player {
     constructor(name) {
         this.name = name;
-        this.type = type;
         this.gameboard = new Gameboard();
     }
 }
