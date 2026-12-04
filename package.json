@@ -1,13 +1,15 @@
 {
-  "name": "Battleship",
+  "name": "battleship",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "battleship project from The Odin Project ",
+  "main": "src/main.js",
   "scripts": {
-    "test": "jest tests/"
+    "dev": "node src/main.js",
+    "test": "jest src/tests/"
   },
   "private": true,
   "devDependencies": {
-    "@babel/preset-env": "^7.29.17"
+    "@babel/preset-env": "^7.29.17",
+    "jest": "^30.5.2"
   }
 }
