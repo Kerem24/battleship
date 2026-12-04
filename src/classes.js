@@ -61,9 +61,15 @@ class Gameboard {
     }
 }
 class Player {
-    constructor(name, type = 'player') {
+    constructor(name) {
         this.name = name;
         this.type = type;
+        this.gameboard = new Gameboard();
+    }
+}
+class Computer {
+    constructor(name) {
+        this.name = name;
         this.gameboard = new Gameboard();
     }
 }
