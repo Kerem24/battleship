@@ -20,7 +20,10 @@ class Ship {
     }
     isSunk() {
         if (this.sunk) return true;
-        return this.timesHit >= this.length;
+        if (this.timesHit >= this.length) {
+            this.sunk = true;
+        }
+        return false;
     }
 }
 class Gameboard {
